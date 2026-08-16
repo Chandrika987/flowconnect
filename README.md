@@ -4,7 +4,7 @@ Pravah is an open-source workflow automation platform that enables teams to desi
 
 It is built with a **React + Vite frontend**, a **lightweight Express server**, and a **modular integration layer (`flowconnect/`)** supporting messaging, CRM, forms, invoicing, and payment systems.
 
----
+
 
 ## 🚀 NSOC '26 Participation
 
